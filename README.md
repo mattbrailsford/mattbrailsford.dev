@@ -9,6 +9,16 @@ This is the repository for my personal blog [mattbrailsford.dev](https://mattbra
 - [astro-og-canvas](https://github.com/delucis/astro-og-canvas) to generate Open Graph images for posts
 - [Giscus](https://giscus.app/) to embed GitHub comments into articles
 
+## Claude Code Plugin
+The `blog` skill for managing posts lives in [`plugin/`](plugin). Install it with:
+
+```
+/plugin marketplace add mattbrailsford/mattbrailsford.dev
+/plugin install blog@mattbrailsford
+```
+
+You'll also need the [GitHub CLI](https://cli.github.com) signed in (`gh auth login`).
+
 ## License
 [MIT](LICENSE.md)
 
