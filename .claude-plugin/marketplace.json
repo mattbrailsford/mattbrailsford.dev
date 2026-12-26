@@ -1,0 +1,12 @@
+{
+  "name": "mattbrailsford",
+  "description": "Claude Code plugins for mattbrailsford.dev",
+  "owner": { "name": "Matt Brailsford" },
+  "plugins": [
+    {
+      "name": "blog",
+      "source": "./plugin",
+      "description": "Create, edit and publish posts on mattbrailsford.dev"
+    }
+  ]
+}
